@@ -237,6 +237,22 @@ If that fails, no amount of C1 through C11 saves it. Build accordingly: everythi
 "after first 10 sales" line exists to make those ten conversations possible, and nothing below
 it should be started until they happen.
 
+## Standing permissions
+
+Vegard has granted these once, so Claude does not ask again:
+
+- Commit and push to the session's `claude/*` branch, and open a PR to `main`.
+- Watch the PR and fix build failures and review comments.
+- Merge to `main` and deploy when `npm run build` and `npm run check` pass and
+  the preview artifact is up to date.
+
+Always ask first about:
+
+- Prices, Stripe links and the checkout text.
+- Anything the non-negotiables in section 2 or the locked decisions in section 4
+  cover. They still apply in full.
+- Anything that changes who can reach the buyer pages under `/l/`.
+
 ## Preview artifact (required after every change)
 
 This repo has exactly ONE preview artifact on claude.ai. Its link is in
